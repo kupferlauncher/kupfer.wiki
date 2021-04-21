@@ -1,6 +1,6 @@
 ## _Announcements about Third-Party Plugins_
 
-List you're third-party plugins here to help spread them to the world.
+Announce the release or existence of you're third-party plugins here to help spread them to the world.
 
 See [[Plugins.Announce.FAQ|Plugins.Announce.FAQ]] for information.
 
